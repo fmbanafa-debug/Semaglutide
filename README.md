@@ -1,0 +1,2 @@
+# Semaglutide
+Exclusivity explained
